@@ -1,3 +1,5 @@
+JUST ADDED GROUPs TO ALREADY GREAT PLUGIN BY by 6-nine (GitHub: 6-nine, commit author 6-nine <vcalovic56@gmail.com>)
+
 # Plugin Manager for Omarchy
 
 A plug icon in the Omarchy bar that opens a panel for managing your shell
