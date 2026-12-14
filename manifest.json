@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.6-nine.plugin-manager",
   "name": "Plugin Manager",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "author": "6-nine",
   "description": "Turn shell plugins on and off, add, update and remove them from the bar",
   "kinds": [
